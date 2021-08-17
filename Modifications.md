@@ -5,7 +5,7 @@
 # RT Clustering
 * The RT-based clustering as the second step of feature grouping has been reworked as described [here](https://github.com/RECETOX/recetox-xMSannotator/pull/17)
 * The clustering by this new method results in a finer grouping of peaks into more individual clusters, see the example image below.
-[TODO]()
+![RT Clustering](images/rt_clustering.png)
 
 # Isotopic Pattern Detection
 * Instead of checking only the isotopic patterns of [M+H] or [M-H] annotated peaks, this modified version checks all adducts for isotopes.
