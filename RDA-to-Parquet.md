@@ -1,4 +1,4 @@
-These are simple instructions how to convert `RDA` file containing annotation database (used in xMSannotator) to `pacquet` format.
+These are simple instructions how to convert `RDA` file containing annotation database (used in xMSannotator) to `parquet` format.
 
 The important steps are defining `filter_keys` and `target_keys`, which are vectors containing keywords to be selected and subsequently renamed, in the respective order.
 
